@@ -1,12 +1,5 @@
-<div align="center">
-
-<!-- Dynamic Visual Header (shuhuNB515-inspired motion, executive dark slate palette) -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:090D16,50:0F172A,100:0284C7&height=185&section=header&text=Nestor%20Ojeda&fontSize=46&fontColor=F8FAFC&animation=fadeIn&fontAlignY=40&desc=Web%20Manager%20%C2%B7%20AI-Native%20Web%20Developer%20%C2%B7%20Automation%20%26%20Plugins&descAlignY=63&descSize=15&stroke=38BDF8&strokeWidth=0" width="100%" alt="Nestor Ojeda" />
-
-<a href="https://github.com/NessOjeda">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=680&lines=Shipping+AI+agents%2C+WordPress+plugins+%26+automated+web+systems.;Bridging+technical+execution%2C+Core+Web+Vitals+%26+AI+Search+(GEO).;Working+with+agencies+%26+teams+in+English+and+Espa%C3%B1ol." alt="Dynamic Focus" />
-</a>
-
+﻿<div align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Nestor Ojeda — Web Manager & AI-Native Web Developer" />
 </div>
 
 <p align="center">
@@ -22,11 +15,9 @@
 
 I manage and engineer production web ecosystems—combining **PHP, WordPress, and JavaScript** foundations with **AI-assisted development, custom agents, and automated QA workflows**.
 
-My work sits at the intersection of **agency-grade web delivery** and **developer tooling**: building lightweight plugins, search/GEO visibility utilities (`llms.txt`, structured data), and repeatable systems that help web teams ship faster without sacrificing performance or design polish.
-
 * **Current:** Web Manager at [eWizer](https://ewizer.com/our-team/), leading web production, technical optimization, and AI-powered operational workflows.
 * **Building:** Open-source WordPress micro-plugins, AI agent skills/workflows for web operations, and automated site auditing tools.
-* **Collaboration:** Available for agency partnerships, technical consulting, and freelance engineering (**English / Español**).
+* **Collaboration:** Open for agency partnerships, technical consulting, and freelance engineering (**English / Español**).
 
 ---
 
@@ -42,10 +33,10 @@ My work sits at the intersection of **agency-grade web delivery** and **develope
 
 ### Selected Projects & Active Lab
 
-* **[`llms-txt-architect`](https://github.com/NessOjeda)** — CLI and WordPress utility to generate, verify, and score enterprise `llms.txt` files for AI Search visibility (ChatGPT, Gemini, Perplexity). *(Shipping next)*
-* **[`wp-ai-onpage-auditor`](https://github.com/NessOjeda)** — Zero-bloat WordPress plugin connecting LLM APIs to audit titles, meta descriptions, schema, and missing image alt-text in batch. *(In development)*
-* **[`webops-agent-skills`](https://github.com/NessOjeda)** — Curated collection of reusable AI agent workflows and prompts for technical site audits, UI review, and Search Console optimization. *(Planned)*
-* **[`cwv-portfolio-pulse`](https://github.com/NessOjeda)** — Automated Lighthouse & PageSpeed Insights tracker running on GitHub Actions for multi-site web managers. *(Planned)*
+* **`llms-txt-architect`** — CLI and WordPress utility to generate, verify, and score enterprise `llms.txt` files for AI Search visibility. *(Shipping next)*
+* **`wp-ai-onpage-auditor`** — Lightweight WordPress plugin connecting LLM APIs to audit titles, meta descriptions, schema, and alt-text in batch. *(In development)*
+* **`webops-agent-skills`** — Reusable AI agent workflows for technical audits, UI review, and Search Console optimization. *(Planned)*
+* **`cwv-portfolio-pulse`** — Automated Lighthouse & PageSpeed Insights tracker on GitHub Actions for multi-site web managers. *(Planned)*
 
 ---
 
@@ -58,7 +49,3 @@ My work sits at the intersection of **agency-grade web delivery** and **develope
     <img alt="Contribution Pulse" src="https://raw.githubusercontent.com/NessOjeda/NessOjeda/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 </div>
-
-<p align="center">
-  <sub>Built & maintained by <b>Nestor Ojeda</b> · <a href="https://www.linkedin.com/in/nestor-ojeda-7422861b6/">LinkedIn</a> · <i>English & Español</i></sub>
-</p>
