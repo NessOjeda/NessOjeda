@@ -31,13 +31,15 @@ I manage and engineer production web ecosystems—combining **PHP, WordPress, an
 
 ---
 
-### Selected Projects & Active Lab
+### Selected Projects & Engineering Lab
 
-* **`llms-txt-architect`** — CLI and WordPress utility to generate, verify, and score enterprise `llms.txt` files for AI Search visibility. *(Shipping next)*
-* **`wp-ai-onpage-auditor`** — Lightweight WordPress plugin connecting LLM APIs to audit titles, meta descriptions, schema, and alt-text in batch. *(In development)*
-* **`webops-agent-skills`** — Reusable AI agent workflows for technical audits, UI review, and Search Console optimization. *(Planned)*
-* **`cwv-portfolio-pulse`** — Automated Lighthouse & PageSpeed Insights tracker on GitHub Actions for multi-site web managers. *(Planned)*
-
+| Repository | Stack & Focus | What It Solves |
+| :--- | :--- | :--- |
+| **[`webops-agent-skills`](https://github.com/NessOjeda/webops-agent-skills)** | `AI Agents` · `YAML Schemas` · `QA` | Reusable AI agent playbooks, webhook schemas, and release-gate checklists for web operations. |
+| **[`llms-txt-architect-wp`](https://github.com/NessOjeda/llms-txt-architect-wp)** | `WordPress` · `PHP` · `Node CLI` | Generates, validates, and scores `llms.txt` files to improve visibility across AI search engines (GEO). |
+| **[`wp-ai-metadata-auditor`](https://github.com/NessOjeda/wp-ai-metadata-auditor)** | `WordPress` · `LLMs` · `WP-CLI` | Batch SEO metadata and `alt`-text auditor with dry-run AI suggestions and CSV/JSON export. |
+| **[`wp-clean-starter-blocks`](https://github.com/NessOjeda/wp-clean-starter-blocks)** | `Gutenberg` · `PHP` · `JSON-LD` | Minimal WordPress starter blocks, CSS tokens, and structured schema helpers focused on speed. |
+| **[`cwv-agency-pulse`](https://github.com/NessOjeda/cwv-agency-pulse)** | `GitHub Actions` · `Node.js` · `CWV` | Automated Core Web Vitals & PageSpeed monitor with an executive dashboard ([Live Demo](https://nessojeda.github.io/cwv-agency-pulse/)). |
 ---
 
 ### Live Contribution Pulse
